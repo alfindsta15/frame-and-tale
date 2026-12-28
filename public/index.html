@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frame and Tale</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23FFD23F'/%3E%3Ccircle cx='16' cy='10' r='4' fill='%23fff' stroke='%230d1530' stroke-width='2.5'/%3E%3Cpath d='M16 15v8M11 26l5-3 5 3' stroke='%230d1530' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/" aria-label="Frame and Tale, beranda"><span class="logo" aria-hidden="true"></span>Frame <span class="amp">&amp;</span> Tale</a>
+  <div class="top-actions">
+    <label class="visually-hidden" for="projectSelect">Proyek</label>
+    <select id="projectSelect" data-change="project"></select>
+    <button class="btn" data-act="newproject">Proyek baru</button>
+    <button class="btn" data-act="renameProject">Ganti nama</button>
+    <button class="btn" data-act="deleteProject">Hapus</button>
+    <button class="btn" data-act="openSettings" id="settingsBtn">Pengaturan</button>
+  </div>
+</header>
+<div class="shell">
+  <nav class="strip" id="strip" aria-label="Langkah pembuatan video"></nav>
+  <main id="app" tabindex="-1"></main>
+</div>
+<div id="status" role="status" aria-live="polite"></div>
+<dialog id="settings"></dialog>
+<dialog id="run"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

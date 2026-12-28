@@ -1,0 +1,77 @@
+FRAME AND TALE v9 - PETUNJUK SINGKAT
+====================================
+
+MENJALANKAN
+1. Ekstrak zip ini ke folder BARU yang kosong.
+2. Klik dua kali jalankan.bat. Browser terbuka sendiri. (Butuh Node.js 18 atau lebih baru, tidak perlu npm install.)
+3. Tutup jendela hitam untuk menghentikan aplikasi.
+
+CARA PAKAI (4 LANGKAH: Cerita, Suara, Video, Telegram)
+Di halaman awal, tulis ide satu kalimat ATAU tempel naskah lengkap, lalu klik "Buat video sekarang".
+
+A. Naskah sendiri (tanpa AI apa pun)
+   Format satu baris per ucapan:
+     Judul: Surat Terakhir
+     Scene 1: stasiun malam
+     Narator: Malam itu hujan turun.
+     Budi: Halo! Ada orang di sini?
+   Aplikasi memilih sendiri latar, waktu, cuaca, benda, gerakan, ekspresi, dan efek suara dari isi kalimat.
+   Semuanya bisa kamu ubah di langkah Cerita.
+
+B. Ide singkat
+   Perlu API key Claude (console.anthropic.com) ATAU Gemini (aistudio.google.com/apikey) di Pengaturan.
+   Tanpa key: di langkah Cerita ada prompt untuk disalin ke Claude, ChatGPT, atau Gemini; tempel jawabannya kembali.
+
+SUARA
+- Dengan API key Gemini: suara tiap karakter dibuat otomatis.
+- Tanpa key: buka Google AI Studio (suara), buat audionya, lalu unggah di langkah Suara. Bisa satu file utuh atau per kalimat.
+- Dengan file audio utuh, aplikasi mendeteksi jeda bicara dan mencocokkan tiap kalimat dengan naskah, supaya gerak mulut dan teks pas.
+  Hasil paling akurat jika ada jeda jelas antar kalimat dan antar scene. Cek dulu lewat tombol "Putar pratinjau" di langkah Video.
+  Untuk ketepatan penuh, unggah suara per kalimat.
+- Claude tidak membuat suara. Suara berasal dari Gemini atau audio yang kamu unggah.
+
+VIDEO
+- Stickman, latar, dan gerakan digambar sendiri oleh aplikasi. Tidak perlu gambar dari situs lain.
+- Mulut stickman bergerak mengikuti suara asli.
+- Teks karaoke: kata yang sudah diucapkan berwarna kuning, kata yang sedang diucapkan oranye, yang belum diucapkan putih. Waktu tiap kata dihitung dari bagian audio yang benar-benar bersuara.
+- "Putar pratinjau" memutar persis seperti hasil akhir, tanpa merekam. "Buat video" merekam dan menyimpan file (MP4 bila browser mendukung, kalau tidak WEBM).
+- Efek suara (langkah, pintu, petir, hujan, dll) dibuat otomatis dan bisa diatur per scene.
+- Musik latar sendiri bisa diunggah. Maskot Nara tampil di pojok dan di penutup (bisa dimatikan).
+- Biarkan tab tetap terbuka saat merekam.
+
+TELEGRAM (penyimpanan video)
+1. Di Telegram, chat @BotFather, kirim /newbot, salin token.
+2. Pengaturan: tempel token, Simpan, lalu kirim pesan "/start KODE" ke botmu.
+3. Video jadi otomatis dikirim bila Telegram sudah terhubung (tombol "Buat video dan kirim ke Telegram").
+4. Kamu juga bisa mengirim ide lewat chat ke bot; proyeknya muncul di aplikasi. Kirim /video 1 untuk mengambil video lagi.
+
+KEAMANAN
+- Aplikasi hanya bisa dibuka dari komputer ini. API key dan token tersimpan di folder data (jangan dibagikan).
+- Token yang pernah ditempel di chat/publik sebaiknya diganti: BotFather -> /revoke.
+
+CATATAN JUJUR
+- Efek suara adalah suara sintetis sederhana, bukan rekaman asli.
+- Gaya visualnya stickman 2D; ekspresi dan gerak dipilih dari isi kalimat, jadi sesekali perlu kamu koreksi di langkah Cerita.
+
+MEMBACA LINK (v15.2)
+- Tempel link apa saja di kotak topik. Urutan membacanya: langsung dari websitenya; untuk YouTube lewat judul dan nama kanal; kalau halaman butuh JavaScript atau menolak, lewat pembaca cadangan r.jina.ai (alamat linknya dikirim ke layanan itu); terakhir memakai deskripsi singkat halaman.
+- Halaman yang butuh login atau berbayar tetap tidak bisa dibaca. Tempel teksnya langsung.
+- Key Groq, ChatGPT, atau Gemini (salah satu saja cukup) dipakai untuk ide, cerita, dan menyusun adegan.
+
+VIDEO JADI IDE (v15.6)
+- Di bagian "Cari ide", klik "Unggah video" (MP4, MOV, WEBM, dan sejenisnya, maksimal 200 MB). Hasilnya 5 ide konten dan ringkasan isi videonya.
+- Ada key Gemini: Gemini menonton gambar dan mendengar suaranya (paling lengkap). Video besar diunggah sementara ke Gemini lalu dihapus lagi.
+- Hanya ada key Groq: yang dibaca hanya ucapannya (transkrip), maksimal sekitar 24 MB, gambar tidak terbaca.
+- Ide yang dihasilkan adalah cerita baru yang terinspirasi dari video, bukan salinan videonya. Pakai video milikmu sendiri atau yang kamu punya izinnya.
+
+KARTU PILIHAN A, B, C (v15.7)
+- Tulis opsi di ceritamu dengan awalan "Pilihan A,", "Pilihan B,", "Pilihan C," (satu opsi per kalimat). Narator membacakannya, dan videonya menampilkan kartu animasi A, B, C yang muncul satu per satu sesuai suara. Kartu yang sedang dibacakan menyala.
+- Contoh: Pilihan A, Amanda mentraktir bakso.
+- Minimal dua opsi supaya kartunya muncul.
+
+GAYA ILUSTRASI SERIAL CERITA (v15.8)
+- Gaya bawaan sekarang meniru video cerita "pilih sendiri": tokoh setengah badan berpipi merah, ruangan lengkap (kereta, kamar, halte, kafe), layar HP (galeri, story, chat), label bagian di atas, kotak teks dengan nama pembicara dan kata yang menyala satu per satu, nama serial di kiri atas, dan kartu pilihan A, B, C di akhir.
+- Di langkah video ada kotak "Gaya tampilan": pilih Ilustrasi atau Stickman lama, dan isi "Nama serial" (teks kiri atas).
+- Di editor adegan ada isian baru: label, kalender, layar HP (jenis galeri/story/chat), dan pilihan akhir (judul, opsi A/B/C, tombol, catatan).
+- Latar selain kamar, kereta, halte, kafe memakai gambar latar lama. Di editor, latar dapur/sekolah/kantor otomatis memakai kamar, toko memakai kafe.
+- Prompt untuk Claude/ChatGPT agar menghasilkan rencana gaya ini ada di PROMPT-PERBAIKI-ANIMASI.md.

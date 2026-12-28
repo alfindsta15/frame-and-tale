@@ -1,0 +1,9 @@
+{
+  "name": "frame-and-tale",
+  "version": "15.8.0",
+  "private": true,
+  "type": "module",
+  "description": "Dari ide jadi video, dipandu lima langkah. Tanpa dependency.",
+  "scripts": {"start": "node server.mjs --open"},
+  "engines": {"node": ">=18"}
+}
